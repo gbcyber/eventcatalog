@@ -47,7 +47,7 @@
     "@ai-sdk/react": "^3.0.17",
     "@astrojs/markdown-remark": "^6.3.10",
     "@astrojs/mdx": "^4.3.13",
-    "@astrojs/node": "^9.5.4",
+    "@astrojs/node": "^10.0.0",
     "@astrojs/react": "^4.4.2",
     "@astrojs/rss": "^4.0.15",
     "@tailwindcss/vite": "^4.1.5",
