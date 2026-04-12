@@ -143,7 +143,7 @@ importers:
         version: 1.2.8(@types/react-dom@18.3.7(@types/react@18.3.26))(@types/react@18.3.26)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@scalar/api-reference-react':
         specifier: ^0.4.37
-        version: 0.4.42(@hyperjump/browser@1.3.1)(axios@1.13.5)(react@18.3.1)(tailwindcss@4.1.18)(typescript@5.9.3)
+        version: 0.4.42(@hyperjump/browser@1.3.1)(axios@1.15.0)(react@18.3.1)(tailwindcss@4.1.18)(typescript@5.9.3)
       '@tailwindcss/typography':
         specifier: ^0.5.16
         version: 0.5.19(tailwindcss@4.1.18)
@@ -175,8 +175,8 @@ importers:
         specifier: ^4.2.0
         version: 4.2.0(@auth/core@0.37.4)(astro@5.17.3(@types/node@20.19.19)(jiti@2.6.1)(lightningcss@1.31.1)(rollup@4.52.4)(terser@5.39.0)(tsx@4.21.0)(typescript@5.9.3)(yaml@2.8.1))
       axios:
-        specifier: ^1.13.5
-        version: 1.13.5
+        specifier: ^1.15.0
+        version: 1.15.0
       boxen:
         specifier: ^8.0.1
         version: 8.0.1
@@ -1737,6 +1737,9 @@ packages:
   '@hyperjump/json-pointer@1.1.1':
     resolution: {integrity: sha512-M0T3s7TC2JepoWPMZQn1W6eYhFh06OXwpMqL+8c5wMVpvnCKNsPgpu9u7WyCI03xVQti8JAeAy4RzUa6SYlJLA==}
 
+  '@hyperjump/json-pointer@1.1.2':
+    resolution: {integrity: sha512-zPNgu1zdhtjQHFNLGzvEsLDsLOEvhRj6u6ktIQmlz7YPESv5uF8SnAe3Dq0oL6gZ6OGWSLq2n7pphRNF6Hpg6w==}
+
   '@hyperjump/json-schema@1.16.3':
     resolution: {integrity: sha512-Vgr6+q05/TDcxTKXFGJEtAs1UDXfisX6vtthQhO3W4r63cNH07TVGJUqgyj34LoHCL1CDsOFjH5fCgSxljfOrg==}
     peerDependencies:
@@ -1747,6 +1750,9 @@ packages:
 
   '@hyperjump/uri@1.3.2':
     resolution: {integrity: sha512-OFo5oxuSEz1ktF/LDdBTptlnPyZ66jywLO4fJRuAhnr7NGnsiL2CPoj1JRVaDqVy0nXvWNsC8O8Muw9DR++eEg==}
+
+  '@hyperjump/uri@1.3.3':
+    resolution: {integrity: sha512-rUqeUdL2aW7lzvSnCL6yUetXYzqxhsBEw9Z7Y1bEhgiRzcfO3kjY0UdD6c4H/bzxe0fXIjYuocjWQzinio8JTQ==}
 
   '@iconify-json/logos@1.2.9':
     resolution: {integrity: sha512-G6VCdFnwZcrT6Eveq3m43oJfLw/CX8plwFcE+2jgv3fiGB64pTmnU7Yd1MNZ/eA+/Re2iEDhuCfSNOWTHwwK8w==}
@@ -3962,8 +3968,8 @@ packages:
     resolution: {integrity: sha512-yOA4wFeI7ET3v32Di/sUybQ+ttP20JHSW3mxLuNGeO0uD6PPcvLrIQXSvy/rhJOWU5JrYh7U4OHplWMmtAtjMg==}
     engines: {node: '>=0.11'}
 
-  axios@1.13.5:
-    resolution: {integrity: sha512-cz4ur7Vb0xS4/KUN0tPWe44eqxrIu31me+fbang3ijiNscE129POzipJJA6zniq2C/Z6sJCjMimjS8Lc/GAs8Q==}
+  axios@1.15.0:
+    resolution: {integrity: sha512-wWyJDlAatxk30ZJer+GeCWS209sA42X+N5jU2jy6oHTp7ufw8uzUTVFBX9+wTfAlhiJXGS0Bq7X6efruWjuK9Q==}
 
   axobject-query@4.1.0:
     resolution: {integrity: sha512-qIj0G9wZbMGNLjLmg1PT6v2mE9AH2zlnADJD/2tC6E00hgmhUOfEB6greHPAfLRSufHqROIUTkw6E+M3lH0PTQ==}
@@ -7065,8 +7071,9 @@ packages:
     resolution: {integrity: sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==}
     engines: {node: '>= 0.10'}
 
-  proxy-from-env@1.1.0:
-    resolution: {integrity: sha512-D+zkORCbA9f1tdWRK0RaCR3GPv50cMxcrz4X8k5LTSUD1Dkw47mKJEZQNunItRTkWwgtaUSo1RVFRIG9ZXiFYg==}
+  proxy-from-env@2.1.0:
+    resolution: {integrity: sha512-cJ+oHTW1VAEa8cJslgmUZrc+sjRKgAKl3Zyse6+PV38hZe/V6Z14TbCuXcan9F9ghlz4QrFr2c92TNF82UkYHA==}
+    engines: {node: '>=10'}
 
   pump@3.0.3:
     resolution: {integrity: sha512-todwxLMY7/heScKmntwQG8CXVkWUOdYxIvY2s0VWAAMh/nd8SoYiRaKjlr7+iCs984f2P8zvrfWcDDYVb73NfA==}
@@ -10061,12 +10068,14 @@ snapshots:
 
   '@hyperjump/browser@1.3.1':
     dependencies:
-      '@hyperjump/json-pointer': 1.1.1
-      '@hyperjump/uri': 1.3.2
+      '@hyperjump/json-pointer': 1.1.2
+      '@hyperjump/uri': 1.3.3
       content-type: 1.0.5
       just-curry-it: 5.3.0
 
   '@hyperjump/json-pointer@1.1.1': {}
+
+  '@hyperjump/json-pointer@1.1.2': {}
 
   '@hyperjump/json-schema@1.16.3(@hyperjump/browser@1.3.1)':
     dependencies:
@@ -10082,6 +10091,8 @@ snapshots:
   '@hyperjump/pact@1.4.0': {}
 
   '@hyperjump/uri@1.3.2': {}
+
+  '@hyperjump/uri@1.3.3': {}
 
   '@iconify-json/logos@1.2.9':
     dependencies:
@@ -11554,7 +11565,7 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.52.4':
     optional: true
 
-  '@scalar/api-client@2.2.62(@hyperjump/browser@1.3.1)(axios@1.13.5)(tailwindcss@4.1.18)(typescript@5.9.3)':
+  '@scalar/api-client@2.2.62(@hyperjump/browser@1.3.1)(axios@1.15.0)(tailwindcss@4.1.18)(typescript@5.9.3)':
     dependencies:
       '@headlessui/tailwindcss': 0.2.2(tailwindcss@4.1.18)
       '@headlessui/vue': 1.7.23(vue@3.5.22(typescript@5.9.3))
@@ -11575,7 +11586,7 @@ snapshots:
       '@scalar/use-toasts': 0.7.9(typescript@5.9.3)
       '@scalar/use-tooltip': 1.0.6(typescript@5.9.3)
       '@vueuse/core': 10.11.1(vue@3.5.22(typescript@5.9.3))
-      '@vueuse/integrations': 11.3.0(axios@1.13.5)(focus-trap@7.6.5)(fuse.js@7.1.0)(vue@3.5.22(typescript@5.9.3))
+      '@vueuse/integrations': 11.3.0(axios@1.15.0)(focus-trap@7.6.5)(fuse.js@7.1.0)(vue@3.5.22(typescript@5.9.3))
       focus-trap: 7.6.5
       fuse.js: 7.1.0
       microdiff: 1.5.0
@@ -11605,9 +11616,9 @@ snapshots:
       - typescript
       - universal-cookie
 
-  '@scalar/api-reference-react@0.4.42(@hyperjump/browser@1.3.1)(axios@1.13.5)(react@18.3.1)(tailwindcss@4.1.18)(typescript@5.9.3)':
+  '@scalar/api-reference-react@0.4.42(@hyperjump/browser@1.3.1)(axios@1.15.0)(react@18.3.1)(tailwindcss@4.1.18)(typescript@5.9.3)':
     dependencies:
-      '@scalar/api-reference': 1.26.2(@hyperjump/browser@1.3.1)(axios@1.13.5)(tailwindcss@4.1.18)(typescript@5.9.3)
+      '@scalar/api-reference': 1.26.2(@hyperjump/browser@1.3.1)(axios@1.15.0)(tailwindcss@4.1.18)(typescript@5.9.3)
       '@scalar/types': 0.0.40
       react: 18.3.1
     transitivePeerDependencies:
@@ -11627,11 +11638,11 @@ snapshots:
       - typescript
       - universal-cookie
 
-  '@scalar/api-reference@1.26.2(@hyperjump/browser@1.3.1)(axios@1.13.5)(tailwindcss@4.1.18)(typescript@5.9.3)':
+  '@scalar/api-reference@1.26.2(@hyperjump/browser@1.3.1)(axios@1.15.0)(tailwindcss@4.1.18)(typescript@5.9.3)':
     dependencies:
       '@floating-ui/vue': 1.1.9(vue@3.5.22(typescript@5.9.3))
       '@headlessui/vue': 1.7.23(vue@3.5.22(typescript@5.9.3))
-      '@scalar/api-client': 2.2.62(@hyperjump/browser@1.3.1)(axios@1.13.5)(tailwindcss@4.1.18)(typescript@5.9.3)
+      '@scalar/api-client': 2.2.62(@hyperjump/browser@1.3.1)(axios@1.15.0)(tailwindcss@4.1.18)(typescript@5.9.3)
       '@scalar/code-highlight': 0.0.24
       '@scalar/components': 0.13.33(typescript@5.9.3)
       '@scalar/oas-utils': 0.2.116(@hyperjump/browser@1.3.1)
@@ -12825,13 +12836,13 @@ snapshots:
       - '@vue/composition-api'
       - vue
 
-  '@vueuse/integrations@11.3.0(axios@1.13.5)(focus-trap@7.6.5)(fuse.js@7.1.0)(vue@3.5.22(typescript@5.9.3))':
+  '@vueuse/integrations@11.3.0(axios@1.15.0)(focus-trap@7.6.5)(fuse.js@7.1.0)(vue@3.5.22(typescript@5.9.3))':
     dependencies:
       '@vueuse/core': 11.3.0(vue@3.5.22(typescript@5.9.3))
       '@vueuse/shared': 11.3.0(vue@3.5.22(typescript@5.9.3))
       vue-demi: 0.14.10(vue@3.5.22(typescript@5.9.3))
     optionalDependencies:
-      axios: 1.13.5
+      axios: 1.15.0
       focus-trap: 7.6.5
       fuse.js: 7.1.0
     transitivePeerDependencies:
@@ -13413,11 +13424,11 @@ snapshots:
 
   avsc@5.7.9: {}
 
-  axios@1.13.5:
+  axios@1.15.0:
     dependencies:
       follow-redirects: 1.15.11
       form-data: 4.0.5
-      proxy-from-env: 1.1.0
+      proxy-from-env: 2.1.0
     transitivePeerDependencies:
       - debug
 
@@ -17039,7 +17050,7 @@ snapshots:
       forwarded: 0.2.0
       ipaddr.js: 1.9.1
 
-  proxy-from-env@1.1.0: {}
+  proxy-from-env@2.1.0: {}
 
   pump@3.0.3:
     dependencies:
